@@ -1,0 +1,25 @@
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    include "gb(extd)"
+    name[Group1]= "LAUCHBoard (UK)";
+
+    key <AE01> { [ 1, exclam,          onesuperior,    NoSymbol ] };
+    key <AE02> { [ 2, quotedbl,        twosuperior,    NoSymbol ] };
+    key <AE03> { [ 3, sterling,        threesuperior,  NoSymbol ] };
+    key <AE04> { [ 4, dollar,          fourthsuperior, NoSymbol ] };
+    key <AE05> { [ 5, percent,         fifthsuperior,  NoSymbol ] };
+    key <AE06> { [ 6, asciicircum,     sixthsuperior,  NoSymbol ] };
+    key <AE07> { [ 7, ampersand,       seventhsuperior,NoSymbol ] };
+    key <AE08> { [ 8, asterisk,        eightsuperior,  NoSymbol ] };
+    key <AE09> { [ 9, parenleft,       ninasuperior,   NoSymbol ] };
+    key <AE10> { [ 0, parenright,      zerosuperior,   NoSymbol ] };
+
+    key <AD05> { [ t, T, trademark,    NoSymbol   ] }; // ™
+    key <AD07> { [ u, U, udiaeresis,   Udiaeresis ] }; // ü, Ü
+    key <AD09> { [ o, O, odiaeresis,   Odiaeresis ] }; // ö, Ö
+
+    key <AC01> { [ a, A, adiaeresis,   Adiaeresis ] }; // ä, Ä
+    key <AC02> { [ s, S, ssharp,       NoSymbol   ] }; // ß
+
+    key <AB03> { [ c, C, copyright,    NoSymbol   ] }; // ©
+};
